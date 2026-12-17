@@ -18,11 +18,11 @@
   <link rel="preload" href="assets/fonts/outfit-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="assets/stylesheet.css">
   <link rel="stylesheet" href="assets/academic-glass.css">
-  <link rel="stylesheet" href="assets/home.css">
+  <link rel="stylesheet" href="assets/home.css?v=overview">
   <script>
     try { document.documentElement.dataset.theme = localStorage.getItem('hsz-theme') || 'light'; } catch {}
   </script>
-  <script defer src="assets/academic-glass.js"></script>
+  <script defer src="assets/academic-glass.js?v=overview"></script>
   <script defer src="assets/home.js"></script>
 </head>
 <body>
@@ -262,10 +262,10 @@
         <p>HumanFlow generates full-body images from text and one of six visual inputs, including pose, depth and edge maps.</p>
       </td>
     </tr>
-    <tr id="paper-phr" data-tags="restoration" class="publication-featured">
+    <tr id="paper-phr" data-tags="restoration" class="publication-featured paper-overview">
       <td class="paper-media">
-        <button class="zoom-figure" type="button" aria-label="Enlarge AAAI 2025 figure" aria-haspopup="dialog">
-          <img loading="lazy" src="images/paper/phr.webp" alt="Portraits before and after highlight removal with PHR-DIFF.">
+        <button class="zoom-figure" type="button" aria-label="Enlarge the PHR-DIFF overview" aria-haspopup="dialog">
+          <img loading="lazy" src="images/paper/phr.webp?v=overview" width="2022" height="855" alt="PHR-DIFF, Figure 2. Training and sampling pipeline, patch-residual training strategy and patch-aware highlight removal module.">
           <span aria-hidden="true">⤢</span>
         </button>
       </td>
@@ -277,10 +277,10 @@
         <p>PHR-DIFF uses a patch-aware diffusion model to remove highlights from portraits while recovering local facial details.</p>
       </td>
     </tr>
-    <tr id="paper-facial" data-tags="restoration" class="publication-featured">
+    <tr id="paper-facial" data-tags="restoration" class="publication-featured paper-overview">
       <td class="paper-media">
-        <button class="zoom-figure" type="button" aria-label="Enlarge IEEE TCSVT 2025 figure" aria-haspopup="dialog">
-          <img loading="lazy" src="images/paper/facial.webp" alt="Examples of facial highlight removal using FHR-Net.">
+        <button class="zoom-figure" type="button" aria-label="Enlarge the FHR-Net overview" aria-haspopup="dialog">
+          <img loading="lazy" src="images/paper/facial.webp?v=overview" width="2072" height="866" alt="FHR-Net, Figure 5. The coarse stage detects highlights and applies cross-context attention, followed by texture enhancement in the refinement stage.">
           <span aria-hidden="true">⤢</span>
         </button>
       </td>

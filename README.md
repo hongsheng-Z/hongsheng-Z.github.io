@@ -28,4 +28,5 @@ The [homepage](https://hongsheng-z.github.io/) uses a static index.html at the r
 - [Outfit](assets/fonts/Outfit-OFL.txt) is distributed under the SIL Open Font License 1.1.
 - Biography, portrait, publications, academic service and awards come from [Hongsheng Zheng’s academic homepage](https://github.com/hongsheng-Z/hongsheng-Z.github.io).
 - School emblems come from [Wuhan University](https://www.whu.edu.cn/xxgk/wdbs.htm), [Yunnan University](https://www.ynu.edu.cn/xxgk/sbyd.htm) and [Huaqiao University](https://www.hqu.edu.cn/).
+- The two highlight removal diagrams are [PHR-DIFF, Figure 2](https://ojs.aaai.org/index.php/AAAI/article/download/33146/35301#page=3) and [FHR-Net, Figure 5](https://graphvision.whu.edu.cn/papers/ZhengHongSheng_TCSVT.pdf#page=5).
 - Publication figures come from the [Wuhan University research group](https://graphvision.whu.edu.cn/), [Hybrid-Mode tracker](https://doi.org/10.1007/s00521-024-10354-4) and [Prediction of fundraising outcomes](https://doi.org/10.1007/s00500-020-04822-x). The Siamese tracking diagram was drawn specifically for this homepage to illustrate the concept.
