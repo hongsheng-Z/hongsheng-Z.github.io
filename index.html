@@ -1,0 +1,482 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hongsheng Zheng | 郑洪笙</title>
+  <meta name="author" content="Hongsheng Zheng">
+  <meta name="description" content="Hongsheng Zheng (郑洪笙), Ph.D. student at Wuhan University. Research on image restoration, human image generation, vision-language models and visual tracking.">
+  <link rel="canonical" href="https://hongsheng-z.github.io/">
+  <meta property="og:type" content="profile">
+  <meta property="og:url" content="https://hongsheng-z.github.io/">
+  <meta property="og:title" content="Hongsheng Zheng | 郑洪笙">
+  <meta property="og:description" content="Ph.D. student at Wuhan University working on image restoration, generative AI and multimodal vision-language models.">
+  <meta property="og:image" content="https://hongsheng-z.github.io/images/profile.webp">
+  <meta property="og:image:alt" content="Hongsheng Zheng">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" type="image/svg+xml" href="images/icon/mobius.svg">
+  <link rel="preload" href="assets/fonts/outfit-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/stylesheet.css">
+  <link rel="stylesheet" href="assets/academic-glass.css">
+  <link rel="stylesheet" href="assets/home.css">
+  <script>
+    try { document.documentElement.dataset.theme = localStorage.getItem('hsz-theme') || 'light'; } catch {}
+  </script>
+  <script defer src="assets/academic-glass.js"></script>
+  <script defer src="assets/home.js"></script>
+</head>
+<body>
+  <canvas id="whale-water" aria-hidden="true"></canvas>
+  <script defer src="assets/ascii-ocean.js"></script>
+  <div class="reading-progress" aria-hidden="true"></div>
+  <header class="glass-header">
+    <a class="glass-monogram" href="#about" aria-label="Hongsheng Zheng — home"><canvas width="96" height="96" aria-hidden="true">HZ.</canvas></a>
+    <nav class="glass-nav" aria-label="Main navigation">
+      <span class="glass-nav-indicator" aria-hidden="true"></span>
+      <a href="#about" aria-current="location">About</a>
+      <a href="#research-heading">Research</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects-heading">Projects</a>
+    </nav>
+    <button class="theme-toggle" type="button" aria-label="Switch to dark theme" aria-pressed="false">
+      <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M20.5 13A8.5 8.5 0 0 1 11 3.5 8.5 8.5 0 1 0 20.5 13Z"/></svg>
+      <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.4 1.4m11.2 11.2L19 19M5 19l1.4-1.4M17.6 6.4 19 5"/></svg>
+    </button>
+  </header>
+
+  <section id="about" class="profile" aria-labelledby="profile-name">
+  <aside>
+    <div class="portrait-frame">
+      <img src="images/profile.webp" fetchpriority="high" alt="Hongsheng Zheng">
+      <nav class="portrait-dock" aria-label="Contact and profiles">
+        <a aria-label="CV" data-hint="CV" id="cv-open" href="cv/" aria-haspopup="dialog" aria-controls="cv-preview">
+                  <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"></path>
+                    <path d="M14 2v6h6"></path>
+                    <path d="M8 13h8"></path>
+                    <path d="M8 17h5"></path>
+                  </svg></a>
+        <a aria-label="Copy email" data-hint="Copy email" href="mailto:hszheng@whu.edu.cn" id="email-copy" class="email-link" title="Click to copy email">
+                  <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="3" y="5" width="18" height="14" rx="2"></rect>
+                    <path d="m3 7 9 6 9-6"></path>
+                  </svg></a>
+        <a aria-label="Google Scholar" data-hint="Google Scholar" target="_blank" rel="noopener noreferrer" href="https://scholar.google.com/citations?user=LuckipUAAAAJ&amp;hl=en">
+                  <svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M12 3 1.5 9 12 15 22.5 9 12 3Z"></path>
+                    <path d="M5 12.1v4.2c0 1.2 3.1 3.2 7 3.2s7-2 7-3.2v-4.2l-7 4-7-4Z"></path>
+                  </svg></a>
+        <a aria-label="GitHub" data-hint="GitHub" target="_blank" rel="noopener noreferrer" href="https://github.com/hongsheng-Z">
+                  <svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M12 .5C5.7.5.6 5.6.6 11.9c0 5 3.3 9.3 7.9 10.8.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.4-3.9-1.4-.5-1.3-1.3-1.7-1.3-1.7-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 .1.5 2.7 3.2 1.9.1-.8.4-1.3.8-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.6.1-3.1 0 0 1-.3 3.2 1.2.9-.3 1.9-.4 2.9-.4s2 .1 2.9.4c2.2-1.5 3.2-1.2 3.2-1.2.6 1.5.2 2.8.1 3.1.8.9 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.2c0 .3.2.7.8.6 4.6-1.5 7.9-5.8 7.9-10.8C23.4 5.6 18.3.5 12 .5Z"></path>
+                  </svg></a>
+        <a aria-label="Zhihu" data-hint="Zhihu" target="_blank" rel="noopener noreferrer" href="https://www.zhihu.com/people/lao-you-tiao-80-26">
+          <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M5 3c-.5 2.1-1.3 4.1-2.6 5.6M4.5 5.5H11m-4 0v6.2Q6.9 17.4 2 21M2 12h9m-4 2 4.3 5.5M13.4 5.4h8.2v12.4h-3.1L15 20.5v-2.7h-1.6z"/></svg>
+        </a>
+      </nav>
+    </div>
+    <div class="profile-meta"><a href="mailto:hszheng@whu.edu.cn">hszheng@whu.edu.cn</a>
+      <div class="metrics">
+        <a class="scholar" href="https://scholar.google.com/citations?user=LuckipUAAAAJ&amp;hl=en">Google Scholar</a>
+        <a class="github" href="https://github.com/hongsheng-Z">GitHub</a>
+      </div>
+      <div class="intro-launch">
+    <button id="intro-play" type="button" aria-haspopup="dialog" aria-controls="intro-story">
+      <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true">
+        <circle cx="12" cy="12" r="12" fill="currentColor"/>
+        <path fill="var(--page)" d="M9.4 7.9a.65.65 0 0 1 1-.55l6.25 4.1a.65.65 0 0 1 0 1.1l-6.25 4.1a.65.65 0 0 1-1-.55Z"/>
+      </svg>
+      <span lang="en">Meet me</span>
+      <span class="intro-line" aria-hidden="true">
+        <svg viewBox="0 0 64 22" preserveAspectRatio="none" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+          <path vector-effect="non-scaling-stroke" d="M-64 11 h12 q2 0 3-2 t3 0 q1 2 3 2 h3 l2 3 3-12 4 16 3-7 h4 c3 0 3-3.5 6-3.5 s3 3.5 6 3.5 h12 h12 q2 0 3-2 t3 0 q1 2 3 2 h3 l2 3 3-12 4 16 3-7 h4 c3 0 3-3.5 6-3.5 s3 3.5 6 3.5 h12"/>
+        </svg>
+      </span>
+      <time datetime="PT45S">0:45</time>
+    </button>
+    </div>
+    </div>
+  </aside>
+  <div class="biography">
+    <div class="profile-names">
+      <h1 id="profile-name" tabindex="-1">Hongsheng Zheng</h1>
+    <button type="button" id="astronaut-btn" lang="zh-CN" title="点击复制简介" aria-label="郑洪笙，点击复制简介">郑洪笙 <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 5V3H3v13h2"/></svg></button>
+    </div>
+
+    <p>I am a Ph.D. student in the School of Computer Science at
+      <img src="images/experience/whu.png" alt=""> <a href="https://www.whu.edu.cn/">Wuhan University</a>, advised by Prof. <a href="https://graphvision.whu.edu.cn/">Chunxia Xiao</a>.</p>
+    <p>My research focuses on image restoration. I study how to remove highlights, shadows and reflections while preserving details such as skin texture. I also work on restoring images degraded by rain, haze and snow. My other interests include generative AI and multimodal vision-language models.</p>
+    <p>Before joining Wuhan University, I studied object tracking and detection with Associate Prof. <a href="https://www.ise.ynu.edu.cn/faculty/103/">Yun Gao</a> at <a href="https://www.ynu.edu.cn/">Yunnan University</a>. I began my research at <a href="https://www.hqu.edu.cn/">Huaqiao University</a>, where I worked with Prof. <a href="https://weiwang.info/">Wei Wang</a> on text mining and crowdfunding.</p>
+  </div>
+  </section>
+<dialog id="intro-story" lang="zh-CN" aria-label="认识郑洪笙">
+    <div class="intro-sky" aria-hidden="true"><canvas id="intro-flock"></canvas></div>
+    <header>
+      <div class="intro-track" aria-hidden="true"></div>
+      <div class="intro-lang" role="group" aria-label="介绍语言 / Language">
+        <button type="button" data-lang="zh-CN" lang="zh-CN" aria-label="中文" aria-pressed="true">中</button>
+        <button type="button" data-lang="en" lang="en" aria-label="English" aria-pressed="false">EN</button>
+      </div>
+      <button type="button" data-action="close" autofocus><b>跳过</b> <span aria-hidden="true">×</span></button>
+    </header>
+    <div class="intro-scenes" aria-live="polite" aria-atomic="true">
+      <section class="work-scene" data-backdrop="dawn" data-seconds="9">
+        <img src="images/profile.webp" alt="" width="88" height="88">
+        <h2 data-en="Hongsheng Zheng">郑洪笙</h2>
+        <ul class="intro-work">
+          <li><h3 data-en="Doctoral studies">博士研究</h3>
+            <p data-en="I am a Ph.D. student in the School of Computer Science at Wuhan University, advised by Prof. Chunxia Xiao.">我在武汉大学计算机学院攻读博士学位，导师是肖春霞教授。</p></li>
+          <li><h3 data-en="Research interests">研究方向</h3>
+            <p data-en="I work on image restoration, controllable image generation and multimodal vision-language models.">我研究图像复原、可控图像生成和多模态视觉语言模型。</p></li>
+        </ul>
+
+      </section>
+      <section class="work-scene" data-backdrop="hospital" data-seconds="9" hidden>
+
+        <h2 data-en="Image restoration">图像复原</h2>
+        <ul class="intro-work">
+          <li><h3 data-en="Portrait highlight removal">人像去高光</h3>
+            <p data-en="Bright reflections can hide facial details. How can we remove glare while preserving skin texture and natural shading?">强光会掩盖面部细节。如何去掉高光，同时保留皮肤纹理与自然的明暗变化？</p></li>
+          <li><h3 data-en="Challenging scenes">复杂场景</h3>
+            <p data-en="I also study how to restore images affected by shadows, reflections, rain, haze and snow.">我也关注图像中的阴影、反射，以及雨、雾、雪对图像清晰度的影响。</p></li>
+        </ul>
+
+      </section>
+      <section class="work-scene" data-backdrop="life" data-seconds="9" hidden>
+
+        <h2 data-en="Human image generation">可控人物图像生成</h2>
+        <ul class="intro-work">
+          <li><h3 data-en="AttriHuman · ACM MM 2026">AttriHuman · ACM MM 2026</h3>
+            <p data-en="AttriHuman uses a human parsing map to place the subject and a text description to specify clothing and appearance.">给定一张人体分割图和一段文字描述，让生成的人物在空间位置、服饰和外观细节上同时符合要求。</p></li>
+          <li><h3 data-en="HumanFlow · SIGGRAPH 2026">HumanFlow · SIGGRAPH 2026</h3>
+            <p data-en="HumanFlow uses flow matching to generate people from text together with keypoints, edges, depth maps or other visual cues.">通过流匹配实现可控人物生成，支持关键点、边缘和深度图等多种输入。</p></li>
+        </ul>
+
+      </section>
+      <section class="work-scene" data-backdrop="galaxies" data-seconds="9" hidden>
+
+        <h2 data-en="Earlier work">研究经历</h2>
+        <ul class="intro-work">
+          <li><h3 data-en="Yunnan University · 2020–2023">云南大学 · 2020–2023</h3>
+            <p data-en="My master’s research focused on single-object tracking, object detection and hybrid backbone networks.">硕士期间，我研究单目标跟踪、目标检测和混合骨干网络。</p></li>
+          <li><h3 data-en="Huaqiao University · 2015–2019">华侨大学 · 2015–2019</h3>
+            <p data-en="As an undergraduate, I worked on text mining and crowdfunding, using machine learning to predict whether projects would reach their funding goals.">本科期间，我研究文本挖掘和众筹管理，用机器学习预测众筹项目能否达到筹资目标。</p></li>
+        </ul>
+
+      </section>
+      <section class="work-scene" data-backdrop="horizon" data-seconds="9" hidden>
+
+        <h2 data-en="Get in touch">联系我</h2>
+        <ul class="intro-work">
+          <li><h3 data-en="Research discussions">学术交流</h3>
+            <p data-en="If you work on image restoration, controllable generation or vision-language models, I would be glad to hear from you.">如果你也在研究图像复原、可控生成或视觉语言模型，欢迎来信交流。</p></li>
+          <li><h3 data-en="Email">电子邮箱</h3>
+            <p data-en="hszheng@whu.edu.cn">hszheng@whu.edu.cn</p></li>
+        </ul>
+        <a class="intro-contact" href="mailto:hszheng@whu.edu.cn"><span data-en="Send an email">邮件联系</span> ↗</a>
+      </section>
+    </div>
+    <div class="intro-bottom">
+      <div class="intro-algorithm"><span lang="en">Powered by</span> <a target="_blank" rel="noopener noreferrer"></a></div>
+    <div class="intro-controls">
+      <button type="button" data-action="prev" aria-label="Previous slide">←</button>
+      <button type="button" data-action="pause">Pause</button>
+      <button type="button" data-action="next" aria-label="Next slide">→</button>
+    </div>
+    </div>
+  </dialog>
+  <main id="academic-content">
+<section id="news" class="reading-section">
+  <div class="section-line">
+    <h2>News</h2>
+    <button type="button" id="all-news" aria-haspopup="dialog" aria-controls="news-archive">All news</button>
+  </div>
+  <ul class="updates">
+    <li class="news-entry"><time class="news-date-badge" datetime="2026-06">Jun. 2026</time><span>AttriHuman was accepted at <strong class="news-highlight">ACM Multimedia 2026</strong>.</span></li>
+    <li class="news-entry"><time class="news-date-badge" datetime="2026-03">Mar. 2026</time><span>HumanFlow was accepted by <strong class="news-highlight">ACM TOG</strong> for <strong class="news-highlight">SIGGRAPH 2026</strong>.</span></li>
+    <li class="news-entry"><time class="news-date-badge" datetime="2024-12">Dec. 2024</time><span>PHR-DIFF was accepted at <strong class="news-highlight">AAAI 2025</strong>.</span></li>
+    <li class="news-entry"><time class="news-date-badge" datetime="2024-09">Sep. 2024</time><span>Our paper on facial highlight removal was accepted by <strong class="news-highlight">IEEE TCSVT</strong>.</span></li>
+    <li class="news-entry"><time class="news-date-badge" datetime="2024-07">Jul. 2024</time><span>Our hybrid-mode tracker was accepted by <strong class="news-highlight">Neural Computing and Applications</strong>.</span></li>
+    <li class="news-entry"><time class="news-date-badge" datetime="2023-09">Sep. 2023</time><span>I started my Ph.D. in the School of Computer Science at <strong class="news-highlight">Wuhan University</strong>.</span></li>
+    <li class="news-entry"><time class="news-date-badge" datetime="2023-03">Mar. 2023</time><span>Our paper on Siamese tracking was accepted at <strong class="news-highlight">IEEE ICSP 2023</strong>.</span></li>
+    <li class="news-entry"><time class="news-date-badge" datetime="2020-09">Sep. 2020</time><span>I started my master’s degree in the School of Information Science and Engineering at <strong class="news-highlight">Yunnan University</strong>.</span></li>
+    <li class="news-entry"><time class="news-date-badge" datetime="2020-08">Aug. 2020</time><span>Our paper on crowdfunding outcomes was accepted by <strong class="news-highlight">Soft Computing</strong>.</span></li>
+  </ul>
+  <dialog id="news-archive" aria-labelledby="news-archive-title">
+    <div class="archive-panel">
+      <header>
+        <h2 id="news-archive-title">All news</h2>
+        <button type="button" aria-label="Close all news" autofocus>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+        </button>
+      </header>
+      <ul class="updates" tabindex="0" aria-label="News archive"></ul>
+    </div>
+  </dialog>
+</section>
+
+<section class="reading-section" id="research-heading">
+  <div class="section-line"><h2>Publications</h2><a target="_blank" rel="noopener noreferrer" href="https://scholar.google.com/citations?user=LuckipUAAAAJ&amp;hl=en"><svg width="16" height="16" style="vertical-align:-3px;margin-right:4px" aria-hidden="true" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M12 3 1.5 9 12 15 22.5 9 12 3Z"></path>
+                    <path d="M5 12.1v4.2c0 1.2 3.1 3.2 7 3.2s7-2 7-3.2v-4.2l-7 4-7-4Z"></path>
+                  </svg>Google Scholar ↗</a></div>
+  <ul class="paper-key" aria-label="Publication symbols">
+    <li><svg viewBox="0 0 24 24" role="img" aria-label="*"><path d="M12 3v18M4.2 7.5l15.6 9M4.2 16.5l15.6-9"/></svg>Corresponding author</li>
+    <li><svg viewBox="0 0 24 24" role="img" aria-label="◆"><path d="M12 3 21 12 12 21 3 12Z" fill="currentColor" stroke="none"/></svg>First author</li>
+  </ul>
+  <div class="tag-filter" role="group" aria-label="Filter publications by topic" id="tagFilter">
+    <button class="tag-btn active" data-tag="all" aria-pressed="true">All</button>
+    <button class="tag-btn" data-tag="generation" aria-pressed="false">Generation</button>
+    <button class="tag-btn" data-tag="restoration" aria-pressed="false">Restoration</button>
+    <button class="tag-btn" data-tag="tracking" aria-pressed="false">Tracking</button>
+    <button class="tag-btn" data-tag="crowdfunding" aria-pressed="false">Crowdfunding</button>
+  </div>
+  <table id="publications" class="publications-table" aria-label="Publications"><tbody>
+    <tr id="paper-attrihuman" data-tags="generation">
+      <td class="paper-media">
+        <button class="zoom-figure" type="button" aria-label="Enlarge ACM MM 2026 figure" aria-haspopup="dialog">
+          <img loading="lazy" src="images/paper/attrihuman.webp" alt="Examples of text and spatial control with the AttriHuman framework.">
+          <span aria-hidden="true">⤢</span>
+        </button>
+      </td>
+      <td>
+        <a class="paper-title" href="https://doi.org/10.1145/3767308.3835833" target="_blank" rel="noopener"><papertitle>AttriHuman: Controllable Human Image Generation with Spatial Alignment and Attribute Consistency</papertitle></a>
+        <span class="venue-badge accepted">ACM MM 2026</span>
+        <div class="publication-authors-shell"><div class="publication-authors">Wenzhuo Fan, <strong class="profile-author"><img src="images/profile.webp" width="15" height="15" alt="">Hongsheng Zheng</strong>, Jianchi Sun, Fei Fang, Chunxia Xiao*</div></div>
+        <a class="resource-link" href="https://doi.org/10.1145/3767308.3835833" target="_blank" rel="noopener"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#resource-paper"/></svg>Paper</a> / <a class="resource-link" href="https://github.com/wenzhuofanfan/AttriHuman" target="_blank" rel="noopener"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#resource-code"/></svg>Repository</a> <span class="rating">CCF A</span>
+        <p>AttriHuman uses a human parsing map to control where each body part appears and a text prompt to specify details such as hairstyle and clothing.</p>
+      </td>
+    </tr>
+    <tr id="paper-humanflow" data-tags="generation">
+      <td class="paper-media">
+        <button class="zoom-figure" type="button" aria-label="Enlarge ACM TOG (SIGGRAPH) 2026 figure" aria-haspopup="dialog">
+          <img loading="lazy" src="images/paper/humanflow.webp" alt="HumanFlow architecture and results for different control inputs.">
+          <span aria-hidden="true">⤢</span>
+        </button>
+      </td>
+      <td>
+        <a class="paper-title" href="https://doi.org/10.1145/3811361" target="_blank" rel="noopener"><papertitle>HumanFlow: Controllable Human Image Generation via Flow Matching</papertitle></a>
+        <span class="venue-badge accepted">ACM TOG (SIGGRAPH) 2026</span>
+        <div class="publication-authors-shell"><div class="publication-authors">Wenzhuo Fan, <strong class="profile-author"><img src="images/profile.webp" width="15" height="15" alt="">Hongsheng Zheng</strong>, Jianchi Sun, Fei Fang, Hong Ding, Chunxia Xiao*</div></div>
+        <a class="resource-link" href="https://doi.org/10.1145/3811361" target="_blank" rel="noopener"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#resource-paper"/></svg>Paper</a> / <a class="resource-link" href="https://wenzhuofanfan.github.io/HumanFlow/" target="_blank" rel="noopener"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#resource-homepage"/></svg>Project</a> / <a class="resource-link" href="https://github.com/wenzhuofanfan/HumanFlow" target="_blank" rel="noopener"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#resource-code"/></svg>Repository</a> <span class="rating">CCF A · JCR Q1</span>
+        <p>HumanFlow generates full-body images from text and one of six visual inputs, including pose, depth and edge maps.</p>
+      </td>
+    </tr>
+    <tr id="paper-phr" data-tags="restoration" class="publication-featured">
+      <td class="paper-media">
+        <button class="zoom-figure" type="button" aria-label="Enlarge AAAI 2025 figure" aria-haspopup="dialog">
+          <img loading="lazy" src="images/paper/phr.webp" alt="Portraits before and after highlight removal with PHR-DIFF.">
+          <span aria-hidden="true">⤢</span>
+        </button>
+      </td>
+      <td>
+        <a class="paper-title" href="https://ojs.aaai.org/index.php/AAAI/article/view/33146" target="_blank" rel="noopener"><papertitle>PHR-DIFF: Portrait Highlights Removal via Patch-aware Diffusion Model</papertitle></a>
+        <span class="venue-badge accepted">AAAI 2025</span>
+        <div class="publication-authors-shell"><div class="publication-authors"><strong class="profile-author"><img src="images/profile.webp" width="15" height="15" alt="">Hongsheng Zheng</strong>, Zhongyun Bao, Gang Fu, Xuze Jiao, Chunxia Xiao*</div></div>
+        <a class="resource-link" href="https://ojs.aaai.org/index.php/AAAI/article/view/33146" target="_blank" rel="noopener"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#resource-paper"/></svg>Paper</a> / <a class="resource-link" href="https://ojs.aaai.org/index.php/AAAI/article/download/33146/35301" target="_blank" rel="noopener"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#resource-paper"/></svg>PDF</a> / <a class="resource-link" href="https://github.com/hongsheng-Z/PHR-DIFF" target="_blank" rel="noopener"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#resource-code"/></svg>Repository</a> <span class="rating">CCF A</span>
+        <p>PHR-DIFF uses a patch-aware diffusion model to remove highlights from portraits while recovering local facial details.</p>
+      </td>
+    </tr>
+    <tr id="paper-facial" data-tags="restoration" class="publication-featured">
+      <td class="paper-media">
+        <button class="zoom-figure" type="button" aria-label="Enlarge IEEE TCSVT 2025 figure" aria-haspopup="dialog">
+          <img loading="lazy" src="images/paper/facial.webp" alt="Examples of facial highlight removal using FHR-Net.">
+          <span aria-hidden="true">⤢</span>
+        </button>
+      </td>
+      <td>
+        <a class="paper-title" href="https://ieeexplore.ieee.org/document/10701516" target="_blank" rel="noopener"><papertitle>Facial Highlight Removal with Cross-Context Attention and Texture Enhancement</papertitle></a>
+        <span class="venue-badge accepted">IEEE TCSVT 2025</span>
+        <div class="publication-authors-shell"><div class="publication-authors"><strong class="profile-author"><img src="images/profile.webp" width="15" height="15" alt="">Hongsheng Zheng</strong>, Wenju Xu, Zhenyu Wang, Xiao Lu, Chunxia Xiao*</div></div>
+        <a class="resource-link" href="https://ieeexplore.ieee.org/document/10701516" target="_blank" rel="noopener"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#resource-paper"/></svg>Paper</a> / <a class="resource-link" href="https://graphvision.whu.edu.cn/papers/ZhengHongSheng_TCSVT.pdf" target="_blank" rel="noopener"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#resource-paper"/></svg>PDF</a> <span class="rating">CCF B · JCR Q1</span>
+        <p>Cross-context attention draws on surrounding facial features to restore areas obscured by highlights. A texture enhancement module recovers fine details.</p>
+      </td>
+    </tr>
+    <tr id="paper-hybrid" data-tags="tracking" class="publication-featured">
+      <td class="paper-media">
+        <button class="zoom-figure" type="button" aria-label="Enlarge NCAA 2024 figure" aria-haspopup="dialog">
+          <img loading="lazy" src="images/paper/hybrid.webp" alt="Object tracking results across video sequences.">
+          <span aria-hidden="true">⤢</span>
+        </button>
+      </td>
+      <td>
+        <a class="paper-title" href="https://link.springer.com/article/10.1007/s00521-024-10354-4" target="_blank" rel="noopener"><papertitle>Hybrid-Mode tracker with online SA-LSTM updater</papertitle></a>
+        <span class="venue-badge accepted">NCAA 2024</span>
+        <div class="publication-authors-shell"><div class="publication-authors"><strong class="profile-author"><img src="images/profile.webp" width="15" height="15" alt="">Hongsheng Zheng</strong>, Yun Gao*, Yaqing Hu, Xuejie Zhang</div></div>
+        <a class="resource-link" href="https://link.springer.com/article/10.1007/s00521-024-10354-4" target="_blank" rel="noopener"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#resource-paper"/></svg>Paper</a> <span class="rating">JCR Q2</span>
+        <p>A hybrid tracker uses an online SA-LSTM updater to follow an object as its appearance changes across video frames.</p>
+      </td>
+    </tr>
+    <tr id="paper-siamese" data-tags="tracking" class="publication-featured">
+      <td class="paper-media">
+        <button class="zoom-figure" type="button" aria-label="Enlarge IEEE ICSP 2023 figure" aria-haspopup="dialog">
+          <img loading="lazy" src="images/paper/siamese.svg" alt="Conceptual illustration of Siamese tracking with a shared backbone and two image inputs.">
+          <span aria-hidden="true">⤢</span>
+        </button>
+      </td>
+      <td>
+        <a class="paper-title" href="https://doi.org/10.1109/ICSP58490.2023.10248907" target="_blank" rel="noopener"><papertitle>Siamese Tracker with Multi-Stage Unified Backbone Network</papertitle></a>
+        <span class="venue-badge accepted">IEEE ICSP 2023</span>
+        <div class="publication-authors-shell"><div class="publication-authors"><strong class="profile-author"><img src="images/profile.webp" width="15" height="15" alt="">Hongsheng Zheng</strong>, Yun Gao*</div></div>
+        <a class="resource-link" href="https://doi.org/10.1109/ICSP58490.2023.10248907" target="_blank" rel="noopener"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#resource-paper"/></svg>Paper</a>
+        <p>The tracker combines convolution and transformers in a multi-stage backbone to capture local detail and global context.</p>
+      </td>
+    </tr>
+    <tr id="paper-pfoc" data-tags="crowdfunding">
+      <td class="paper-media">
+        <button class="zoom-figure" type="button" aria-label="Enlarge Soft Computing 2020 figure" aria-haspopup="dialog">
+          <img loading="lazy" src="images/paper/pfoc.webp" alt="Comparison of model performance on crowdfunding data.">
+          <span aria-hidden="true">⤢</span>
+        </button>
+      </td>
+      <td>
+        <a class="paper-title" href="https://link.springer.com/article/10.1007/s00500-020-04822-x" target="_blank" rel="noopener"><papertitle>Prediction of fundraising outcomes for crowdfunding projects based on deep learning: a multimodel comparative study</papertitle></a>
+        <span class="venue-badge accepted">Soft Computing 2020</span>
+        <div class="publication-authors-shell"><div class="publication-authors">Wei Wang, <strong class="profile-author"><img src="images/profile.webp" width="15" height="15" alt="">Hongsheng Zheng</strong>, Yenchun Jim Wu*</div></div>
+        <a class="resource-link" href="https://link.springer.com/article/10.1007/s00500-020-04822-x" target="_blank" rel="noopener"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#resource-paper"/></svg>Paper</a> / <a class="resource-link" href="https://github.com/hongsheng-Z/Pfoc" target="_blank" rel="noopener"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#resource-code"/></svg>Code</a> <span class="rating">CCF C · JCR Q2</span>
+        <p>We compared a multilayer perceptron with five other machine learning models to predict whether Kickstarter projects would reach their funding goals.</p>
+      </td>
+    </tr>
+  </tbody></table>
+  <dialog id="figure-view" aria-label="Publication figure">
+<button type="button" aria-label="Close figure">×</button>
+<img alt="">
+</dialog>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="resource-code" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M12 .5C5.7.5.6 5.6.6 11.9c0 5 3.3 9.3 7.9 10.8.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.4-3.9-1.4-.5-1.3-1.3-1.7-1.3-1.7-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 .1.5 2.7 3.2 1.9.1-.8.4-1.3.8-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.6.1-3.1 0 0 1-.3 3.2 1.2.9-.3 1.9-.4 2.9-.4s2 .1 2.9.4c2.2-1.5 3.2-1.2 3.2-1.2.6 1.5.2 2.8.1 3.1.8.9 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.2c0 .3.2.7.8.6 4.6-1.5 7.9-5.8 7.9-10.8C23.4 5.6 18.3.5 12 .5Z"></path>
+                  </symbol>
+  <symbol id="resource-paper" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3h9l5 5v13H5z M14 3v6h5 M9 13h6M9 17h4"/></symbol>
+  <symbol id="resource-homepage" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11 12 3l9 8M5 10v11h5v-7h4v7h5V10"/></symbol>
+</svg>
+</section>
+<section id="experience" class="page-section experience-section" aria-labelledby="experience-title">
+  <h2 id="experience-title">Experience</h2>
+  <ol class="experience-list">
+    <li class="experience-item">
+      <img class="experience-logo" src="images/experience/whu.png" alt="" width="52" height="52" loading="lazy">
+      <div class="experience-details">
+        <div class="experience-header">
+          <h3><a href="https://www.whu.edu.cn/">Wuhan University</a></h3>
+          <span class="experience-date">2023.09 – Present</span>
+        </div>
+        <p class="experience-role">Ph.D. student in Computer Science</p>
+        <div class="experience-outputs">Advised by <a href="https://graphvision.whu.edu.cn/">Prof. Chunxia Xiao</a></div>
+        <div class="experience-outputs">Image restoration, generative AI and vision-language models</div>
+      </div>
+    </li>
+    <li class="experience-item">
+      <img class="experience-logo" src="images/experience/ynu.png" alt="" width="52" height="52" loading="lazy">
+      <div class="experience-details">
+        <div class="experience-header">
+          <h3><a href="https://www.ynu.edu.cn/">Yunnan University</a></h3>
+          <span class="experience-date">2020.09 – 2023</span>
+        </div>
+        <p class="experience-role">Master’s degree in Computer Science and Technology</p>
+        <div class="experience-outputs">Advised by <a href="https://www.ise.ynu.edu.cn/faculty/103/">Associate Prof. Yun Gao</a></div>
+        <div class="experience-outputs">Single-object tracking, object detection and hybrid backbone networks</div>
+      </div>
+    </li>
+    <li class="experience-item">
+      <img class="experience-logo" src="images/experience/hqu.png" alt="" width="52" height="52" loading="lazy">
+      <div class="experience-details">
+        <div class="experience-header">
+          <h3><a href="https://www.hqu.edu.cn/">Huaqiao University</a></h3>
+          <span class="experience-date">2015 – 2019</span>
+        </div>
+        <p class="experience-role">Bachelor’s degree in Information Management and Information Systems</p>
+        <div class="experience-outputs">Advised by <a href="https://weiwang.info/">Prof. Wei Wang</a></div>
+        <div class="experience-outputs">Text mining and crowdfunding management</div>
+      </div>
+    </li>
+  </ol>
+</section>
+<section id="projects" class="reading-section">
+  <h2 id="projects-heading">Projects</h2>
+  <ul id="project-list">
+    <li><a href="https://github.com/hongsheng-Z/PHR-DIFF" target="_blank" rel="noopener"><span>PHR-DIFF</span><small>hongsheng-Z</small><span class="stars" aria-label="0 GitHub stars">☆ 0</span><span class="external" aria-hidden="true">↗</span></a></li>
+    <li><a href="https://github.com/wenzhuofanfan/AttriHuman" target="_blank" rel="noopener"><span>AttriHuman</span><small>wenzhuofanfan</small><span class="stars" aria-label="0 GitHub stars">☆ 0</span><span class="external" aria-hidden="true">↗</span></a></li>
+    <li><a href="https://github.com/wenzhuofanfan/HumanFlow" target="_blank" rel="noopener"><span>HumanFlow</span><small>wenzhuofanfan</small><span class="stars" aria-label="3 GitHub stars">☆ 3</span><span class="external" aria-hidden="true">↗</span></a></li>
+    <li><a href="https://github.com/hongsheng-Z/Pfoc" target="_blank" rel="noopener"><span>Pfoc</span><small>hongsheng-Z</small><span class="stars" aria-label="1 GitHub stars">☆ 1</span><span class="external" aria-hidden="true">↗</span></a></li>
+  </ul>
+</section>
+<section id="service" class="page-section" aria-labelledby="service-title">
+  <h2 id="service-title">Academic Service</h2>
+  <dl class="service-list">
+    <div class="service-row">
+      <dt>
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 6C9 4 6 3.5 2 4v15c4-.5 7 0 10 2 3-2 6-2.5 10-2V4c-4-.5-7 0-10 2Zm0 0v15M5 8l4 1m-4 3 4 1"/></svg>
+        Journal Reviewer
+      </dt>
+      <dd><span>IEEE TVCG</span><span>IEEE TCSVT</span></dd>
+    </div>
+    <div class="service-row">
+      <dt>
+        <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="5" r="3"/><path d="M6 13a6 5 0 0 1 12 0M3 13h18v3H3zM6 16l1 6h10l1-6M19 13V8l2-2"/></svg>
+        Conference Reviewer
+      </dt>
+      <dd><span>CVPR</span><span>ICCV</span><span>AAAI</span><span>ACM MM</span></dd>
+    </div>
+  </dl>
+</section>
+<section id="awards" class="page-section" aria-labelledby="awards-title">
+  <h2 id="awards-title">Awards and Honors</h2>
+  <ul>
+    <li><time datetime="2025-11">Nov. 2025</time><span>Huawei Scholarship, First Prize (top 1%)</span></li>
+    <li><time datetime="2025-10">Oct. 2025</time><span>Ph.D. Academic Scholarship, First Prize (top 5%)</span></li>
+    <li><time datetime="2025-10">Oct. 2025</time><span>Outstanding Ph.D. Student, Wuhan University</span></li>
+  </ul>
+</section>
+</main>
+
+<footer class="mountain-footer" aria-label="Contact">
+  <div class="mountain-stage">
+    <picture><img class="mountain-img" src="images/experience/background-1440.webp" alt="" loading="lazy" decoding="async"></picture>
+    <div class="mountain-content">
+      <h2>Keep Exploring</h2>
+      <p class="mountain-sub">Wuhan University · Wuhan, China</p>
+      <div class="mountain-actions">
+        <a href="mailto:hszheng@whu.edu.cn" class="mountain-cta">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+          <span>Get in Touch</span>
+        </a>
+      </div>
+      <p class="mountain-footnote">
+        <span>Hongsheng Zheng | 郑洪笙</span>
+        <span class="mountain-updated">Updated December 17, 2026</span>
+        <span class="mountain-template"><a href="https://github.com/w-r-s/w-r-s.github.io" target="_blank" rel="noopener">Template by Rongsheng Wang</a></span>
+      </p>
+    </div>
+  </div>
+</footer>
+<dialog id="cv-preview" aria-labelledby="cv-title">
+  <header>
+    <button id="cv-print" type="button">Print / Save PDF</button>
+    <button id="cv-close" aria-label="Close CV" type="button" autofocus>×</button>
+  </header>
+  <article>
+    <h2 id="cv-title">Hongsheng Zheng <span lang="zh-CN">郑洪笙</span></h2>
+    <p>School of Computer Science · Wuhan University<br>
+      <a href="mailto:hszheng@whu.edu.cn">hszheng@whu.edu.cn</a> · <a href="https://hongsheng-z.github.io/">hongsheng-z.github.io</a></p>
+    <h3>Education</h3>
+    <ul id="cv-education"></ul>
+    <h3>Research Interests</h3>
+    <p>Image restoration, generative AI, multimodal vision-language models and visual tracking</p>
+    <h3>Programming</h3>
+    <p>Python, C and Java</p>
+    <h3>Publications</h3>
+    <ol id="cv-papers"></ol>
+    <h3>Academic Service</h3>
+    <p>Reviewer for IEEE TVCG, IEEE TCSVT, CVPR, ICCV, AAAI and ACM MM</p>
+    <h3>Awards and Honors</h3>
+    <ul id="cv-awards"></ul>
+  </article>
+</dialog>
+<div id="notice" role="status" aria-live="polite"></div>
+<button id="backToTop" type="button" aria-label="Back to top" title="Back to top">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+      <polyline points="18 15 12 9 6 15"/>
+    </svg>
+  </button>
+</body>
+</html>

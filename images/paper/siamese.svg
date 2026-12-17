@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="930" height="600" viewBox="0 0 930 600" role="img" aria-labelledby="title">
+<title id="title">Siamese tracking concept, illustrated for this homepage</title>
+<defs>
+  <marker id="end" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path fill="#4b6781" d="M0 0 10 5 0 10Z"/></marker>
+  <g id="scene">
+    <rect fill="#daeafa" width="200" height="148" rx="12"/>
+    <path d="M0 103 60 49 124 100 161 80 200 94V148H0" fill="#99c4b7"/>
+    <path d="M0 120h200v28H0" fill="#8594a4"/>
+  </g>
+  <g id="car"><path d="M-33 8V-6l12-3 9-13h25L24-8l12 3V8" fill="#d46435"/><path d="M-12-18H11l7 10H-18Z" fill="white"/>
+    <g fill="#324458"><circle cx="21" cy="8" r="7"/><circle cx="-19" cy="8" r="7"/></g></g>
+  <g id="features"><rect width="205" height="120" rx="19" fill="#dcebf8" stroke="#829fb8" stroke-width="3"/>
+    <path d="M36 25v70m27-62v54m26-47v40" stroke="#41678a" stroke-width="13"/>
+    <g fill="#518678"><rect x="116" y="27" width="62" height="17" rx="4"/><rect x="116" y="52" width="62" height="17" rx="4"/><rect x="116" y="77" width="62" height="17" rx="4"/></g></g>
+</defs>
+<rect width="930" height="600" fill="#fff"/>
+<g font-family="Arial,sans-serif" fill="#163552" text-anchor="middle">
+  <g font-weight="bold" font-size="31"><text x="143" y="62">Template</text><text x="143" y="343">Search region</text>
+    <text x="458" y="265">Shared</text><text x="458" y="305">backbone</text><text x="789" y="165">Match</text></g>
+  <use href="#scene" x="43" y="88"/><use href="#car" transform="translate(143 167) scale(1.85)"/>
+  <use href="#scene" x="43" y="371"/><use href="#car" x="192" y="482"/>
+  <use href="#features" x="356" y="102"/><use href="#features" x="356" y="385"/>
+  <use href="#scene" x="689" y="215"/><use href="#car" x="838" y="326"/>
+  <rect x="794" y="297" width="87" height="53" fill="none" stroke="#008248" stroke-width="5"/>
+  <g fill="none" stroke="#4b6781" stroke-width="5" marker-end="url(#end)">
+    <path d="M255 162H340"/><path d="M255 445H340"/><path d="M575 162H623V290H672"/><path d="M575 445H623V290H672"/>
+  </g>
+  <text x="789" y="410" font-size="27">Target location</text>
+  <text x="465" y="573" font-size="26" fill="#526577">Siamese tracking · Conceptual illustration</text>
+</g></svg>
