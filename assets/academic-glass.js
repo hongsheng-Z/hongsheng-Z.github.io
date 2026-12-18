@@ -79,7 +79,6 @@
   const image = dialog.querySelector('img');
   document.querySelectorAll('.zoom-figure').forEach(button => {
     button.onclick = () => {
-      dialog.classList.toggle('overview', !!button.closest('.paper-overview'));
       image.src = button.querySelector('img').src;
       image.alt = button.querySelector('img').alt;
       dialog.showModal();

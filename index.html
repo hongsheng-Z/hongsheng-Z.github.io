@@ -17,12 +17,12 @@
   <link rel="icon" type="image/svg+xml" href="images/icon/mobius.svg">
   <link rel="preload" href="assets/fonts/outfit-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="assets/stylesheet.css">
-  <link rel="stylesheet" href="assets/academic-glass.css">
-  <link rel="stylesheet" href="assets/home.css?v=overview">
+  <link rel="stylesheet" href="assets/academic-glass.css?v=figures">
+  <link rel="stylesheet" href="assets/home.css?v=figures">
   <script>
     try { document.documentElement.dataset.theme = localStorage.getItem('hsz-theme') || 'light'; } catch {}
   </script>
-  <script defer src="assets/academic-glass.js?v=overview"></script>
+  <script defer src="assets/academic-glass.js?v=figures"></script>
   <script defer src="assets/home.js"></script>
 </head>
 <body>
@@ -234,7 +234,7 @@
   <table id="publications" class="publications-table" aria-label="Publications"><tbody>
     <tr id="paper-attrihuman" data-tags="generation">
       <td class="paper-media">
-        <button class="zoom-figure" type="button" aria-label="Enlarge ACM MM 2026 figure" aria-haspopup="dialog">
+        <button class="zoom-figure crop-top" type="button" aria-label="Enlarge ACM MM 2026 figure" aria-haspopup="dialog">
           <img loading="lazy" src="images/paper/attrihuman.webp" alt="Examples of text and spatial control with the AttriHuman framework.">
           <span aria-hidden="true">⤢</span>
         </button>
@@ -249,7 +249,7 @@
     </tr>
     <tr id="paper-humanflow" data-tags="generation">
       <td class="paper-media">
-        <button class="zoom-figure" type="button" aria-label="Enlarge ACM TOG (SIGGRAPH) 2026 figure" aria-haspopup="dialog">
+        <button class="zoom-figure crop-top" type="button" aria-label="Enlarge ACM TOG (SIGGRAPH) 2026 figure" aria-haspopup="dialog">
           <img loading="lazy" src="images/paper/humanflow.webp" alt="HumanFlow architecture and results for different control inputs.">
           <span aria-hidden="true">⤢</span>
         </button>
@@ -262,7 +262,7 @@
         <p>HumanFlow generates full-body images from text and one of six visual inputs, including pose, depth and edge maps.</p>
       </td>
     </tr>
-    <tr id="paper-phr" data-tags="restoration" class="publication-featured paper-overview">
+    <tr id="paper-phr" data-tags="restoration" class="publication-featured">
       <td class="paper-media">
         <button class="zoom-figure" type="button" aria-label="Enlarge the PHR-DIFF overview" aria-haspopup="dialog">
           <img loading="lazy" src="images/paper/phr.webp?v=overview" width="2022" height="855" alt="PHR-DIFF, Figure 2. Training and sampling pipeline, patch-residual training strategy and patch-aware highlight removal module.">
@@ -277,7 +277,7 @@
         <p>PHR-DIFF uses a patch-aware diffusion model to remove highlights from portraits while recovering local facial details.</p>
       </td>
     </tr>
-    <tr id="paper-facial" data-tags="restoration" class="publication-featured paper-overview">
+    <tr id="paper-facial" data-tags="restoration" class="publication-featured">
       <td class="paper-media">
         <button class="zoom-figure" type="button" aria-label="Enlarge the FHR-Net overview" aria-haspopup="dialog">
           <img loading="lazy" src="images/paper/facial.webp?v=overview" width="2072" height="866" alt="FHR-Net, Figure 5. The coarse stage detects highlights and applies cross-context attention, followed by texture enhancement in the refinement stage.">
@@ -294,7 +294,7 @@
     </tr>
     <tr id="paper-hybrid" data-tags="tracking" class="publication-featured">
       <td class="paper-media">
-        <button class="zoom-figure" type="button" aria-label="Enlarge NCAA 2024 figure" aria-haspopup="dialog">
+        <button class="zoom-figure crop-top" type="button" aria-label="Enlarge NCAA 2024 figure" aria-haspopup="dialog">
           <img loading="lazy" src="images/paper/hybrid.webp" alt="Object tracking results across video sequences.">
           <span aria-hidden="true">⤢</span>
         </button>

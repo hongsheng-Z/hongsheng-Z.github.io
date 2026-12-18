@@ -326,7 +326,7 @@ body #academic-content heading:first-of-type {margin-top:0}
 #tagFilter .tag-btn.active .tag-count {color:inherit}
 #tagFilter .tag-count {padding:0;margin-left:6px;font:11px ui-monospace,monospace;color:inherit;background:none;min-width:0}
 #publications,#publications tbody {width:100%;display:block}
-#publications tr[data-tags] {display:grid;position:relative;grid-template-columns:23% minmax(0,1fr);gap:22px;padding:17px 0;border-bottom:1px solid var(--line);isolation:isolate}
+#publications tr[data-tags] {display:grid;position:relative;grid-template-columns:27% minmax(0,1fr);gap:24px;align-items:center;padding:19px 0;border-bottom:1px solid var(--line);isolation:isolate}
 /* Keep paper text and figures above the glass and its moving rim. */
 #publications tr[data-tags]::before,
 #publications tr[data-tags]::after {
@@ -387,16 +387,20 @@ body #academic-content heading:first-of-type {margin-top:0}
   .paper-notes {column-gap:9px}
   .paper-notes dd {column-gap:10px}
 }
-.zoom-figure {position:relative;display:grid;place-items:center;padding:6px;width:100%;aspect-ratio:1.55;border:1px solid #0001;border-radius:12px;overflow:hidden;background:white}
-.zoom-figure img {width:100%;height:100%;position:absolute;inset:0;object-fit:contain;transition:transform .45s var(--ease)}
-.zoom-figure span,#figure-view button {position:absolute;right:6px;bottom:6px;display:grid;place-items:center;background:var(--glass);backdrop-filter:blur(12px);color:var(--ink);width:28px;height:28px;border-radius:50%;box-shadow:0 1px 6px #0002;opacity:0;transition:.2s}
-.zoom-figure:is(:hover,:focus-visible) img {transform:scale(1.035)}
+.zoom-figure {
+  display:block;position:relative;box-sizing:border-box;width:100%;aspect-ratio:8/5;
+  padding:0;border:1px solid #0002;border-radius:8px;background:white;
+}
+.zoom-figure img {position:absolute;inset:0;width:100%;height:100%;border-radius:7px;object-fit:contain}
+/* Use the top panels of tall composite figures in the list only. */
+.zoom-figure.crop-top img {object-fit:cover;object-position:top}
+.zoom-figure span,#figure-view button {position:absolute;display:grid;place-items:center;background:var(--surface);color:var(--ink);border-radius:50%;box-shadow:0 1px 6px #0002}
+.zoom-figure span {width:20px;height:20px;top:-9px;right:-9px;opacity:0;transition:opacity .2s}
 .zoom-figure:is(:hover,:focus-visible) span {opacity:1}
-.zoom-figure span {background:var(--surface)}
-#figure-view {padding:12px;max-width:90vw;box-sizing:border-box;border:1px solid #fff8;border-radius:18px;background:var(--glass);backdrop-filter:blur(20px)}
+#figure-view {overflow:visible;padding:4px;max-width:90vw;box-sizing:border-box;border:1px solid #fff8;border-radius:8px;background:var(--glass);backdrop-filter:blur(20px)}
 #figure-view::backdrop {background:#1117;backdrop-filter:blur(9px)}
-#figure-view img {display:block;max-width:100%;max-height:80vh;border-radius:9px}
-#figure-view button {background:var(--surface);opacity:1;top:16px;right:16px;border:1px solid var(--line);width:40px;height:40px;font-size:24px}
+#figure-view img {display:block;max-width:100%;max-height:80vh;max-height:min(80vh,calc(100dvh - 120px));border-radius:4px}
+#figure-view button {top:-49px;right:0;border:1px solid var(--line);width:40px;height:40px;font-size:24px}
 #publicationToggleRow,#publicationToggleRow td {display:block;background:none;border:none}
 #publicationToggle,#more-projects {font:500 14px/1.5 var(--site-font);color:var(--ink);padding:12px 18px;border:1px solid var(--line);border-radius:99px;background:var(--glass);margin:14px auto 0;width:fit-content;transition:transform .2s,box-shadow .2s}
 #more-projects:not([hidden]) {display:block}
@@ -448,7 +452,7 @@ body #academic-content heading:first-of-type {margin-top:0}
  #academic-content h2 {font-size:25px}
  #academic-content .news-entry {grid-template-columns:1fr;gap:3px}
  #publications tr[data-tags] {grid-template-columns:minmax(0,1fr);gap:9px}
- #publications .paper-media {width:45%!important}
+ #figure-view {max-width:calc(100vw - 8px);padding:2px}
  .zoom-figure span {opacity:1}
  #experience .experience-item {grid-template-columns:40px minmax(0,1fr);gap:13px;align-items:start}
  #experience .experience-logo {width:40px;height:40px}
@@ -681,7 +685,6 @@ html:has(#intro-story[open]) {overflow:hidden}
   body #backToTop {position: static; margin: 12px auto; transform: none}
 }
 @media (max-width: 560px) {
-  #publications .zoom-figure {aspect-ratio: 2; max-height: 210px}
   #tagFilter.tag-filter {width: 100%; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr))}
   #tagFilter .tag-btn {padding: 8px 0; min-height: 36px; white-space: nowrap}
   #tagFilter .tag-count {margin-left: 3px}

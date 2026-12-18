@@ -22,24 +22,6 @@ body .profile-meta .metrics a {
 #publications p {margin:6px 0 0;color:var(--secondary)}
 #publications .rating {font-size:12px;color:var(--muted);margin-left:10px;white-space:nowrap}
 #publications, #projects-heading {scroll-margin-top:96px}
-/* Let each wide diagram set the height of its frame, including on mobile. */
-@media (min-width:561px) {
-  #publications tr.paper-overview {grid-template-columns:35% minmax(0,1fr)}
-}
-#publications .paper-overview .zoom-figure {
-  display:block;padding:0;aspect-ratio:auto;max-height:none;border-radius:5px;overflow:visible;
-}
-#publications .paper-overview .zoom-figure img {
-  position:static;display:block;width:100%;height:auto;transform:none;border-radius:4px;
-}
-/* Keep controls clear of the diagrams and their legends. */
-.paper-overview .zoom-figure span {width:20px;height:20px;top:-9px;right:-9px;bottom:auto}
-#figure-view.overview {overflow:visible;padding:4px;border-radius:8px}
-#figure-view.overview img {border-radius:4px;max-height:min(80vh,calc(100dvh - 120px))}
-#figure-view.overview button {top:-49px;right:0}
-@media (max-width:560px) {
-  #figure-view.overview {max-width:calc(100vw - 8px);padding:2px}
-}
 #awards li {min-width:0;width:auto;white-space:normal}
 #awards time {flex:0 0 86px;white-space:nowrap}
 #notice:not(:empty) {
