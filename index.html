@@ -11,14 +11,14 @@
   <meta property="og:url" content="https://hongsheng-z.github.io/">
   <meta property="og:title" content="Hongsheng Zheng | 郑洪笙">
   <meta property="og:description" content="Ph.D. student at Wuhan University working on image restoration, generative AI and multimodal vision-language models.">
-  <meta property="og:image" content="https://hongsheng-z.github.io/images/profile.webp">
+  <meta property="og:image" content="https://hongsheng-z.github.io/images/profile.webp?v=20261219">
   <meta property="og:image:alt" content="Hongsheng Zheng">
   <meta name="twitter:card" content="summary">
   <link rel="icon" type="image/svg+xml" href="images/icon/mobius.svg">
   <link rel="preload" href="assets/fonts/outfit-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="assets/stylesheet.css">
-  <link rel="stylesheet" href="assets/academic-glass.css?v=figures">
-  <link rel="stylesheet" href="assets/home.css?v=figures">
+  <link rel="stylesheet" href="assets/academic-glass.css?v=20261219">
+  <link rel="stylesheet" href="assets/home.css?v=20261219">
   <script>
     try { document.documentElement.dataset.theme = localStorage.getItem('hsz-theme') || 'light'; } catch {}
   </script>
@@ -47,7 +47,7 @@
   <section id="about" class="profile" aria-labelledby="profile-name">
   <aside>
     <div class="portrait-frame">
-      <img src="images/profile.webp" fetchpriority="high" alt="Hongsheng Zheng">
+      <img src="images/profile.webp?v=20261219" fetchpriority="high" alt="Hongsheng Zheng">
       <nav class="portrait-dock" aria-label="Contact and profiles">
         <a aria-label="CV" data-hint="CV" id="cv-open" href="cv/" aria-haspopup="dialog" aria-controls="cv-preview">
                   <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -121,7 +121,7 @@
     </header>
     <div class="intro-scenes" aria-live="polite" aria-atomic="true">
       <section class="work-scene" data-backdrop="dawn" data-seconds="9">
-        <img src="images/profile.webp" alt="" width="88" height="88">
+        <img src="images/profile.webp?v=20261219" alt="" width="88" height="88">
         <h2 data-en="Hongsheng Zheng">郑洪笙</h2>
         <ul class="intro-work">
           <li><h3 data-en="Doctoral studies">博士研究</h3>
@@ -232,6 +232,20 @@
     <button class="tag-btn" data-tag="crowdfunding" aria-pressed="false">Crowdfunding</button>
   </div>
   <table id="publications" class="publications-table" aria-label="Publications"><tbody>
+    <tr id="paper-porlit" data-tags="restoration" class="publication-featured">
+      <td class="paper-media">
+        <button class="zoom-figure" type="button" aria-label="Enlarge PorLit-Fixer restoration examples" aria-haspopup="dialog">
+          <img loading="lazy" src="images/paper/porlit.webp" width="1310" height="726" alt="PorLit-Fixer, Figure 1(a). Portraits before and after removal of highlights, cast shadows and eyeglass reflections.">
+          <span aria-hidden="true">⤢</span>
+        </button>
+      </td>
+      <td>
+        <span class="paper-title"><papertitle>PorLit-Fixer: Unified Portrait Photometric Restoration via Collaborative Physical Light Fixers</papertitle></span>
+        <span class="venue-badge">Under review</span>
+        <div class="publication-authors-shell"><div class="publication-authors"><strong class="profile-author"><img src="images/profile.webp?v=20261219" width="15" height="15" alt="">Hongsheng Zheng</strong>, Wenzhuo Fan, Jianchi Sun, Jiahao Xia, Jiangjian Yu, Min Xu, Chunxia Xiao*</div></div>
+        <p>PorLit-Fixer removes specular highlights, cast shadows and eyeglass reflections from portraits, even when these effects overlap.</p>
+      </td>
+    </tr>
     <tr id="paper-attrihuman" data-tags="generation">
       <td class="paper-media">
         <button class="zoom-figure crop-top" type="button" aria-label="Enlarge ACM MM 2026 figure" aria-haspopup="dialog">
@@ -242,7 +256,7 @@
       <td>
         <a class="paper-title" href="https://doi.org/10.1145/3767308.3835833" target="_blank" rel="noopener"><papertitle>AttriHuman: Controllable Human Image Generation with Spatial Alignment and Attribute Consistency</papertitle></a>
         <span class="venue-badge accepted">ACM MM 2026</span>
-        <div class="publication-authors-shell"><div class="publication-authors">Wenzhuo Fan, <strong class="profile-author"><img src="images/profile.webp" width="15" height="15" alt="">Hongsheng Zheng</strong>, Jianchi Sun, Fei Fang, Chunxia Xiao*</div></div>
+        <div class="publication-authors-shell"><div class="publication-authors">Wenzhuo Fan, <strong class="profile-author"><img src="images/profile.webp?v=20261219" width="15" height="15" alt="">Hongsheng Zheng</strong>, Jianchi Sun, Fei Fang, Chunxia Xiao*</div></div>
         <a class="resource-link" href="https://doi.org/10.1145/3767308.3835833" target="_blank" rel="noopener"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#resource-paper"/></svg>Paper</a> / <a class="resource-link" href="https://github.com/wenzhuofanfan/AttriHuman" target="_blank" rel="noopener"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#resource-code"/></svg>Repository</a> <span class="rating">CCF A</span>
         <p>AttriHuman uses a human parsing map to control where each body part appears and a text prompt to specify details such as hairstyle and clothing.</p>
       </td>
@@ -257,7 +271,7 @@
       <td>
         <a class="paper-title" href="https://doi.org/10.1145/3811361" target="_blank" rel="noopener"><papertitle>HumanFlow: Controllable Human Image Generation via Flow Matching</papertitle></a>
         <span class="venue-badge accepted">ACM TOG (SIGGRAPH) 2026</span>
-        <div class="publication-authors-shell"><div class="publication-authors">Wenzhuo Fan, <strong class="profile-author"><img src="images/profile.webp" width="15" height="15" alt="">Hongsheng Zheng</strong>, Jianchi Sun, Fei Fang, Hong Ding, Chunxia Xiao*</div></div>
+        <div class="publication-authors-shell"><div class="publication-authors">Wenzhuo Fan, <strong class="profile-author"><img src="images/profile.webp?v=20261219" width="15" height="15" alt="">Hongsheng Zheng</strong>, Jianchi Sun, Fei Fang, Hong Ding, Chunxia Xiao*</div></div>
         <a class="resource-link" href="https://doi.org/10.1145/3811361" target="_blank" rel="noopener"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#resource-paper"/></svg>Paper</a> / <a class="resource-link" href="https://wenzhuofanfan.github.io/HumanFlow/" target="_blank" rel="noopener"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#resource-homepage"/></svg>Project</a> / <a class="resource-link" href="https://github.com/wenzhuofanfan/HumanFlow" target="_blank" rel="noopener"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#resource-code"/></svg>Repository</a> <span class="rating">CCF A · JCR Q1</span>
         <p>HumanFlow generates full-body images from text and one of six visual inputs, including pose, depth and edge maps.</p>
       </td>
@@ -272,7 +286,7 @@
       <td>
         <a class="paper-title" href="https://ojs.aaai.org/index.php/AAAI/article/view/33146" target="_blank" rel="noopener"><papertitle>PHR-DIFF: Portrait Highlights Removal via Patch-aware Diffusion Model</papertitle></a>
         <span class="venue-badge accepted">AAAI 2025</span>
-        <div class="publication-authors-shell"><div class="publication-authors"><strong class="profile-author"><img src="images/profile.webp" width="15" height="15" alt="">Hongsheng Zheng</strong>, Zhongyun Bao, Gang Fu, Xuze Jiao, Chunxia Xiao*</div></div>
+        <div class="publication-authors-shell"><div class="publication-authors"><strong class="profile-author"><img src="images/profile.webp?v=20261219" width="15" height="15" alt="">Hongsheng Zheng</strong>, Zhongyun Bao, Gang Fu, Xuze Jiao, Chunxia Xiao*</div></div>
         <a class="resource-link" href="https://ojs.aaai.org/index.php/AAAI/article/view/33146" target="_blank" rel="noopener"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#resource-paper"/></svg>Paper</a> / <a class="resource-link" href="https://ojs.aaai.org/index.php/AAAI/article/download/33146/35301" target="_blank" rel="noopener"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#resource-paper"/></svg>PDF</a> / <a class="resource-link" href="https://github.com/hongsheng-Z/PHR-DIFF" target="_blank" rel="noopener"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#resource-code"/></svg>Repository</a> <span class="rating">CCF A</span>
         <p>PHR-DIFF uses a patch-aware diffusion model to remove highlights from portraits while recovering local facial details.</p>
       </td>
@@ -287,7 +301,7 @@
       <td>
         <a class="paper-title" href="https://ieeexplore.ieee.org/document/10701516" target="_blank" rel="noopener"><papertitle>Facial Highlight Removal with Cross-Context Attention and Texture Enhancement</papertitle></a>
         <span class="venue-badge accepted">IEEE TCSVT 2025</span>
-        <div class="publication-authors-shell"><div class="publication-authors"><strong class="profile-author"><img src="images/profile.webp" width="15" height="15" alt="">Hongsheng Zheng</strong>, Wenju Xu, Zhenyu Wang, Xiao Lu, Chunxia Xiao*</div></div>
+        <div class="publication-authors-shell"><div class="publication-authors"><strong class="profile-author"><img src="images/profile.webp?v=20261219" width="15" height="15" alt="">Hongsheng Zheng</strong>, Wenju Xu, Zhenyu Wang, Xiao Lu, Chunxia Xiao*</div></div>
         <a class="resource-link" href="https://ieeexplore.ieee.org/document/10701516" target="_blank" rel="noopener"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#resource-paper"/></svg>Paper</a> / <a class="resource-link" href="https://graphvision.whu.edu.cn/papers/ZhengHongSheng_TCSVT.pdf" target="_blank" rel="noopener"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#resource-paper"/></svg>PDF</a> <span class="rating">CCF B · JCR Q1</span>
         <p>Cross-context attention draws on surrounding facial features to restore areas obscured by highlights. A texture enhancement module recovers fine details.</p>
       </td>
@@ -302,7 +316,7 @@
       <td>
         <a class="paper-title" href="https://link.springer.com/article/10.1007/s00521-024-10354-4" target="_blank" rel="noopener"><papertitle>Hybrid-Mode tracker with online SA-LSTM updater</papertitle></a>
         <span class="venue-badge accepted">NCAA 2024</span>
-        <div class="publication-authors-shell"><div class="publication-authors"><strong class="profile-author"><img src="images/profile.webp" width="15" height="15" alt="">Hongsheng Zheng</strong>, Yun Gao*, Yaqing Hu, Xuejie Zhang</div></div>
+        <div class="publication-authors-shell"><div class="publication-authors"><strong class="profile-author"><img src="images/profile.webp?v=20261219" width="15" height="15" alt="">Hongsheng Zheng</strong>, Yun Gao*, Yaqing Hu, Xuejie Zhang</div></div>
         <a class="resource-link" href="https://link.springer.com/article/10.1007/s00521-024-10354-4" target="_blank" rel="noopener"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#resource-paper"/></svg>Paper</a> <span class="rating">JCR Q2</span>
         <p>A hybrid tracker uses an online SA-LSTM updater to follow an object as its appearance changes across video frames.</p>
       </td>
@@ -317,7 +331,7 @@
       <td>
         <a class="paper-title" href="https://doi.org/10.1109/ICSP58490.2023.10248907" target="_blank" rel="noopener"><papertitle>Siamese Tracker with Multi-Stage Unified Backbone Network</papertitle></a>
         <span class="venue-badge accepted">IEEE ICSP 2023</span>
-        <div class="publication-authors-shell"><div class="publication-authors"><strong class="profile-author"><img src="images/profile.webp" width="15" height="15" alt="">Hongsheng Zheng</strong>, Yun Gao*</div></div>
+        <div class="publication-authors-shell"><div class="publication-authors"><strong class="profile-author"><img src="images/profile.webp?v=20261219" width="15" height="15" alt="">Hongsheng Zheng</strong>, Yun Gao*</div></div>
         <a class="resource-link" href="https://doi.org/10.1109/ICSP58490.2023.10248907" target="_blank" rel="noopener"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#resource-paper"/></svg>Paper</a>
         <p>The tracker combines convolution and transformers in a multi-stage backbone to capture local detail and global context.</p>
       </td>
@@ -332,7 +346,7 @@
       <td>
         <a class="paper-title" href="https://link.springer.com/article/10.1007/s00500-020-04822-x" target="_blank" rel="noopener"><papertitle>Prediction of fundraising outcomes for crowdfunding projects based on deep learning: a multimodel comparative study</papertitle></a>
         <span class="venue-badge accepted">Soft Computing 2020</span>
-        <div class="publication-authors-shell"><div class="publication-authors">Wei Wang, <strong class="profile-author"><img src="images/profile.webp" width="15" height="15" alt="">Hongsheng Zheng</strong>, Yenchun Jim Wu*</div></div>
+        <div class="publication-authors-shell"><div class="publication-authors">Wei Wang, <strong class="profile-author"><img src="images/profile.webp?v=20261219" width="15" height="15" alt="">Hongsheng Zheng</strong>, Yenchun Jim Wu*</div></div>
         <a class="resource-link" href="https://link.springer.com/article/10.1007/s00500-020-04822-x" target="_blank" rel="noopener"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#resource-paper"/></svg>Paper</a> / <a class="resource-link" href="https://github.com/hongsheng-Z/Pfoc" target="_blank" rel="noopener"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#resource-code"/></svg>Code</a> <span class="rating">CCF C · JCR Q2</span>
         <p>We compared a multilayer perceptron with five other machine learning models to predict whether Kickstarter projects would reach their funding goals.</p>
       </td>
@@ -443,7 +457,7 @@
       </div>
       <p class="mountain-footnote">
         <span>Hongsheng Zheng | 郑洪笙</span>
-        <span class="mountain-updated">Updated December 17, 2026</span>
+        <span class="mountain-updated">Updated December 19, 2026</span>
         <span class="mountain-template"><a href="https://github.com/w-r-s/w-r-s.github.io" target="_blank" rel="noopener">Template by Rongsheng Wang</a></span>
       </p>
     </div>

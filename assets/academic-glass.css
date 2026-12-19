@@ -488,7 +488,7 @@ body #academic-content heading:first-of-type {margin-top:0}
   text-underline-offset:.18em;
   transition:color .18s ease,text-decoration-color .18s ease;
 }
-#publications td a.paper-title {
+#publications td .paper-title {
   color:var(--ink);
   text-decoration:none;
 }
@@ -498,7 +498,7 @@ body #academic-content heading:first-of-type {margin-top:0}
   -webkit-box-decoration-break:clone;
   box-decoration-break:clone;
 }
-#publications .paper-title:is(:hover,:focus-visible) papertitle {background-size:100% 1px}
+#publications a.paper-title:is(:hover,:focus-visible) papertitle {background-size:100% 1px}
 @media (prefers-reduced-motion:no-preference) {
   #publications .paper-title papertitle {transition:background-size .24s var(--ease)}
 }

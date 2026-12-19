@@ -1,6 +1,6 @@
 [hidden] {display:none!important}
 button {cursor:pointer}
-.portrait-frame > img {object-position:center top;aspect-ratio:1/1.04}
+.portrait-frame > img {object-position:center;aspect-ratio:1/1.04}
 .portrait-dock {max-width:190px;margin-inline:auto}
 body .portrait-dock a {min-height:36px;max-height:38px;aspect-ratio:auto}
 @media (min-width:701px) {
@@ -56,7 +56,7 @@ html:has(dialog[open]) {overflow:hidden}
 #cv-preview h3 {margin:18px 0 6px;font-weight:550;border-bottom:1px solid var(--line)}
 #cv-preview :is(p,li,a) {font-size:inherit;line-height:1.5;margin:4px 0}
 #cv-preview :is(ul,ol) {margin:6px 0;padding-left:1.4em}
-#cv-papers a {font-weight:600}
+#cv-papers .paper-title {font-weight:600}
 @media print {
   html:has(#cv-preview[open]),body:has(#cv-preview[open]) {overflow:visible!important;background:white!important;padding:0!important}
   body:has(#cv-preview[open]) > :not(#cv-preview),#cv-preview header {display:none!important}

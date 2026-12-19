@@ -16,7 +16,8 @@ The [homepage](https://hongsheng-z.github.io/) uses a static index.html at the r
 
 ## Updating the page
 
-- Edit the profile, bilingual “Meet me” slides, news, papers and experience directly in `index.html`.
+- Edit the profile, bilingual “Meet me” slides, news, papers and experience directly in [`index.html`](index.html). Commit changes to `master` to publish them.
+- To update the portrait, replace `images/profile.webp` and change its `?v=` date in `index.html` so browsers load the new photo.
 - Add news in reverse chronological order. The first five entries appear on the homepage. The archive includes every entry.
 - Each publication uses a row in `#publications`. Match the row’s `data-tags` to the topic buttons and put its figure in `images/paper`.
 - Project star counts are a static snapshot from December 17, 2026. Update the displayed numbers and accessible labels when refreshing the projects.

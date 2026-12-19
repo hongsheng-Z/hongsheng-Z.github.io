@@ -21,7 +21,7 @@ repository               : "https://hongsheng-Z/hongsheng-Z.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "profile.png"
+  avatar           : "profile.webp"
   name             : "&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;郑&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;洪&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;笙"
   pronouns         : # example: "she/her"  
   bio              : "PhD Student at Wuhan University"
